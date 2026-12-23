@@ -128,7 +128,7 @@ export function loadStorageMode(): StorageMode {
   if (typeof window === "undefined") return "local";
   try {
     const val = window.localStorage.getItem(STORAGE_MODE_KEY);
-    return val === "session" ? "session" : "local";
+    return val === "local" ? "local" : "session";
   } catch {
     return "local";
   }
@@ -282,7 +282,7 @@ export function buildAuthHeaders(
   return headers;
 }
 
-export function filterFreeModels(provider: ProviderId, ids: string[]): string[] {
+/** One-key onboarding: seat distinct models round-robin across ready providers, so a single key still yields a decorrelated council. */ export function buildStarterRoster(configs: ProviderConfigMap, limit = 3): ModelRef[] { const ready = PROVIDERS.filter((p) => isProviderReady(p, configs[p.id])); const roster: ModelRef[] = []; const seen = new Set<string>(); for (let round = 0; roster.length < limit; round++) { let added = false; for (const p of ready) { const model = p.suggestedModels[round]; if (!model) continue; const ref = makeModelRef(p.id, model); if (seen.has(ref.id)) continue; seen.add(ref.id); roster.push(ref); added = true; if (roster.length >= limit) break; } if (!added) break; } return roster; } export function filterFreeModels(provider: ProviderId, ids: string[]): string[] {
   const sorted = [...new Set(ids)].sort((a, b) => a.localeCompare(b));
   if (provider === "openrouter") {
     const free = sorted.filter((id) => id.endsWith(":free"));
