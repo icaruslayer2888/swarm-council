@@ -21,7 +21,7 @@ Bring-your-own-key (BYOK) web app for running a collaborative panel of free-tier
 
 ## Privacy & proxy guarantees (`worker/index.ts`)
 
-- API keys stay in browser storage (`localStorage` or opt-in `sessionStorage`).
+- API keys stay in browser storage: `sessionStorage` by default, `localStorage` only when explicitly chosen. One ready key seats a starter council. Static responses carry CSP and security headers (`public/_headers`); seats use decorrelated lenses/temperatures and structured review excludes self-review.
 - Run history and custom skills stay local in browser IndexedDB (never includes API keys).
 - The edge proxy only forwards `GET /models` and `POST /chat/completions` to the 5 allowlisted provider base URLs, validates `Origin`, rate-limits per IP (`60 req / 60s`, using `PROXY_RATE_LIMITER` when bound or a bounded per-isolate fallback on Pages), caps `POST` bodies at `256 KiB`, strips cookies/arbitrary headers, streams upstream bodies without buffering, and emits metadata-only logs (never keys, prompts, or responses).
 
