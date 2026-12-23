@@ -1,0 +1,1052 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T13:36:04.768Z",
+  "count": 50,
+  "sources": [
+    {
+      "repo": "obra/superpowers",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "category": "methodology",
+      "count": 7
+    },
+    {
+      "repo": "mattpocock/skills",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "category": "engineering",
+      "count": 15
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "category": "marketing",
+      "count": 16
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "category": "research",
+      "count": 12
+    }
+  ],
+  "skills": [
+    {
+      "id": "engineering-code-review",
+      "name": "code-review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews i",
+      "tags": [
+        "code-review",
+        "review",
+        "quality",
+        "diff"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/code-review/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1117,
+      "fullTokens": 1545,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-codebase-design",
+      "name": "codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabu",
+      "tags": [
+        "architecture",
+        "design",
+        "modules",
+        "refactor"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/codebase-design/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1133,
+      "fullTokens": 1439,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "tags": [
+        "bug",
+        "debug",
+        "diagnosis",
+        "error"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/diagnosing-bugs/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1127,
+      "fullTokens": 2115,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-domain-modeling",
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "tags": [
+        "domain",
+        "schema",
+        "data-model",
+        "types"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/domain-modeling/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 844,
+      "fullTokens": 844,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-grilling",
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "tags": [
+        "grill",
+        "challenge",
+        "requirements",
+        "interview"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/productivity/grilling/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 430,
+      "fullTokens": 430,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-improve-codebase-architecture",
+      "name": "improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "tags": [
+        "architecture",
+        "refactor",
+        "cleanup",
+        "coupling"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1086,
+      "fullTokens": 1439,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-perfect-docs",
+      "name": "perfect-docs",
+      "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for",
+      "tags": [
+        "docs",
+        "documentation",
+        "readme",
+        "writing"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/in-progress/perfect-docs/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1111,
+      "fullTokens": 1103,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-retro",
+      "name": "retro",
+      "description": "Conduct a retrospective on a coding session.",
+      "tags": [
+        "retro",
+        "retrospective",
+        "postmortem",
+        "lessons"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/retro/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1067,
+      "fullTokens": 1067,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-tdd",
+      "name": "tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "tags": [
+        "tdd",
+        "test",
+        "testing"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/tdd/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 934,
+      "fullTokens": 934,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-teach",
+      "name": "teach",
+      "description": "Teach the user a new skill or concept, within this workspace.",
+      "tags": [
+        "teach",
+        "explain",
+        "tutorial",
+        "learn"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/productivity/teach/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1127,
+      "fullTokens": 2400,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-to-questionnaire",
+      "name": "to-questionnaire",
+      "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+      "tags": [
+        "questions",
+        "survey",
+        "clarify",
+        "interview"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/productivity/to-questionnaire/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 684,
+      "fullTokens": 684,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-to-spec",
+      "name": "to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "tags": [
+        "spec",
+        "requirements",
+        "prd",
+        "design-doc"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/to-spec/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 706,
+      "fullTokens": 706,
+      "excerpted": false
+    },
+    {
+      "id": "engineering-to-tickets",
+      "name": "to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "tags": [
+        "tickets",
+        "issues",
+        "tasks",
+        "breakdown"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/to-tickets/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1144,
+      "fullTokens": 1362,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-triage",
+      "name": "triage",
+      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+      "tags": [
+        "triage",
+        "priority",
+        "bugs",
+        "backlog"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/triage/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1116,
+      "fullTokens": 1589,
+      "excerpted": true
+    },
+    {
+      "id": "engineering-writing-for-agents",
+      "name": "writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "tags": [
+        "prompts",
+        "agent",
+        "skill",
+        "instructions"
+      ],
+      "category": "engineering",
+      "source": "github",
+      "sourceRepo": "mattpocock/skills",
+      "sourceUrl": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/productivity/writing-for-agents/SKILL.md",
+      "license": "MIT",
+      "commitSha": "9ea1c1c",
+      "estimatedTokens": 1143,
+      "fullTokens": 2683,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-ab-testing",
+      "name": "ab-testing",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup",
+      "tags": [
+        "ab-test",
+        "experiment",
+        "hypothesis",
+        "conversion"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ab-testing/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1134,
+      "fullTokens": 3231,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-competitors",
+      "name": "competitors",
+      "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see c",
+      "tags": [
+        "competitor",
+        "comparison",
+        "positioning",
+        "alternatives"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/competitors/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1126,
+      "fullTokens": 2904,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-copy-editing",
+      "name": "copy-editing",
+      "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences ",
+      "tags": [
+        "editing",
+        "copy",
+        "clarity",
+        "rewrite"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copy-editing/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1134,
+      "fullTokens": 4532,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-copywriting",
+      "name": "copywriting",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims mus",
+      "tags": [
+        "copywriting",
+        "copy",
+        "headline",
+        "landing-page",
+        "messaging"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1113,
+      "fullTokens": 4511,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-cro",
+      "name": "cro",
+      "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see sign",
+      "tags": [
+        "cro",
+        "conversion",
+        "landing-page",
+        "funnel"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/cro/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1139,
+      "fullTokens": 1813,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-free-tools",
+      "name": "free-tools",
+      "description": "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-",
+      "tags": [
+        "free-tool",
+        "calculator",
+        "lead-gen",
+        "seo"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/free-tools/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1116,
+      "fullTokens": 1672,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-launch",
+      "name": "launch",
+      "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, se",
+      "tags": [
+        "launch",
+        "gtm",
+        "release",
+        "product-hunt"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/launch/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1142,
+      "fullTokens": 3780,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-marketing-ideas",
+      "name": "marketing-ideas",
+      "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see tha",
+      "tags": [
+        "marketing",
+        "growth",
+        "ideas",
+        "distribution"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/marketing-ideas/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1102,
+      "fullTokens": 1314,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-marketing-loops",
+      "name": "marketing-loops",
+      "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see mark",
+      "tags": [
+        "growth",
+        "loops",
+        "viral",
+        "retention"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/marketing-loops/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1119,
+      "fullTokens": 2286,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-offers",
+      "name": "offers",
+      "description": "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-s",
+      "tags": [
+        "offer",
+        "value-prop",
+        "positioning",
+        "sales"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/offers/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1112,
+      "fullTokens": 2222,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-onboarding",
+      "name": "onboarding",
+      "description": "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emai",
+      "tags": [
+        "onboarding",
+        "activation",
+        "ux",
+        "retention"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/onboarding/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1111,
+      "fullTokens": 3121,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-paywalls",
+      "name": "paywalls",
+      "description": "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscript",
+      "tags": [
+        "paywall",
+        "upgrade",
+        "freemium",
+        "conversion"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/paywalls/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1118,
+      "fullTokens": 1357,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-pricing",
+      "name": "pricing",
+      "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, s",
+      "tags": [
+        "pricing",
+        "tiers",
+        "saas",
+        "monetization",
+        "plans"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/pricing/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1127,
+      "fullTokens": 3196,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-programmatic-seo",
+      "name": "programmatic-seo",
+      "description": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content p",
+      "tags": [
+        "seo",
+        "programmatic",
+        "pages",
+        "templates"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/programmatic-seo/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1139,
+      "fullTokens": 1746,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-referrals",
+      "name": "referrals",
+      "description": "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch v",
+      "tags": [
+        "referral",
+        "word-of-mouth",
+        "incentives",
+        "growth"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/referrals/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1121,
+      "fullTokens": 2432,
+      "excerpted": true
+    },
+    {
+      "id": "marketing-seo-audit",
+      "name": "seo-audit",
+      "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start he",
+      "tags": [
+        "seo",
+        "search",
+        "audit",
+        "ranking",
+        "keywords"
+      ],
+      "category": "marketing",
+      "source": "github",
+      "sourceRepo": "coreyhaines31/marketingskills",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md",
+      "license": "MIT",
+      "commitSha": "52e78c7",
+      "estimatedTokens": 1093,
+      "fullTokens": 3130,
+      "excerpted": true
+    },
+    {
+      "id": "methodology-dispatching-parallel-agents",
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "tags": [
+        "parallel",
+        "agents",
+        "decompose",
+        "workflow"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 1134,
+      "fullTokens": 1472,
+      "excerpted": true
+    },
+    {
+      "id": "methodology-receiving-code-review",
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "tags": [
+        "feedback",
+        "code-review",
+        "critique",
+        "pr"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 1142,
+      "fullTokens": 1470,
+      "excerpted": true
+    },
+    {
+      "id": "methodology-requesting-code-review",
+      "name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "tags": [
+        "code-review",
+        "pr",
+        "diff",
+        "review"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 590,
+      "fullTokens": 590,
+      "excerpted": false
+    },
+    {
+      "id": "methodology-systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "tags": [
+        "debug",
+        "bug",
+        "error",
+        "root-cause",
+        "troubleshoot"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 1143,
+      "fullTokens": 2343,
+      "excerpted": true
+    },
+    {
+      "id": "methodology-test-driven-development",
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "tags": [
+        "tdd",
+        "test",
+        "testing",
+        "unit-test",
+        "red-green"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 1143,
+      "fullTokens": 2356,
+      "excerpted": true
+    },
+    {
+      "id": "methodology-verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "tags": [
+        "verify",
+        "check",
+        "test",
+        "validation"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 828,
+      "fullTokens": 828,
+      "excerpted": false
+    },
+    {
+      "id": "methodology-writing-plans",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "tags": [
+        "plan",
+        "roadmap",
+        "spec",
+        "tasks",
+        "implementation"
+      ],
+      "category": "methodology",
+      "source": "github",
+      "sourceRepo": "obra/superpowers",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md",
+      "license": "MIT",
+      "commitSha": "522986d",
+      "estimatedTokens": 1134,
+      "fullTokens": 2541,
+      "excerpted": true
+    },
+    {
+      "id": "research-experimental-design",
+      "name": "experimental-design",
+      "description": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, me",
+      "tags": [
+        "experiment",
+        "controls",
+        "sample-size",
+        "design",
+        "variables"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/experimental-design/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1103,
+      "fullTokens": 3706,
+      "excerpted": true
+    },
+    {
+      "id": "research-exploratory-data-analysis",
+      "name": "exploratory-data-analysis",
+      "description": "Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5, FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier and transformation sensi",
+      "tags": [
+        "eda",
+        "data",
+        "analysis",
+        "statistics",
+        "outliers"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/exploratory-data-analysis/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1146,
+      "fullTokens": 3488,
+      "excerpted": true
+    },
+    {
+      "id": "research-hypothesis-generation",
+      "name": "hypothesis-generation",
+      "description": "Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and preregistration-ready analysis plans. Used when turning observations or preliminary findin",
+      "tags": [
+        "hypothesis",
+        "research",
+        "theory",
+        "testable"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/hypothesis-generation/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1059,
+      "fullTokens": 3961,
+      "excerpted": true
+    },
+    {
+      "id": "research-literature-review",
+      "name": "literature-review",
+      "description": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature searches, screening, citation checking, or preparing Markdown and ",
+      "tags": [
+        "literature",
+        "review",
+        "papers",
+        "citations",
+        "research"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/literature-review/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 989,
+      "fullTokens": 2960,
+      "excerpted": true
+    },
+    {
+      "id": "research-markdown-mermaid-writing",
+      "name": "markdown-mermaid-writing",
+      "description": "Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. Provides syntax references, document templates, accessibility guidance, and version-aware rendering checks. Use when a user requests Markdown, M",
+      "tags": [
+        "mermaid",
+        "diagram",
+        "flowchart",
+        "markdown",
+        "visual"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/markdown-mermaid-writing/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1047,
+      "fullTokens": 3865,
+      "excerpted": true
+    },
+    {
+      "id": "research-market-research-reports",
+      "name": "market-research-reports",
+      "description": "Builds evidence-traceable market research reports and assumption-driven market sizing or forecast scenarios. Use for market definition, industry and customer evidence, competitive landscapes, TAM/SAM/SOM reconciliation, forecast sensitivity, and auditable repo",
+      "tags": [
+        "market",
+        "research",
+        "report",
+        "sizing",
+        "tam"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/market-research-reports/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1135,
+      "fullTokens": 3661,
+      "excerpted": true
+    },
+    {
+      "id": "research-peer-review",
+      "name": "peer-review",
+      "description": "Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Supports authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, ",
+      "tags": [
+        "peer-review",
+        "paper",
+        "critique",
+        "methodology",
+        "manuscript"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/peer-review/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1136,
+      "fullTokens": 3276,
+      "excerpted": true
+    },
+    {
+      "id": "research-scholar-evaluation",
+      "name": "scholar-evaluation",
+      "description": "Provides qualitative-first, evidence-traceable developmental review of scholarly works and audit low-stakes research-assessment rubrics with optional local quality controls. Never use for ranking people or consequential decisions.",
+      "tags": [
+        "evaluate",
+        "paper",
+        "quality",
+        "rigor",
+        "research"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scholar-evaluation/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1142,
+      "fullTokens": 2947,
+      "excerpted": true
+    },
+    {
+      "id": "research-scientific-critical-thinking",
+      "name": "scientific-critical-thinking",
+      "description": "Evaluates scientific claims and evidence quality. Applies to experimental design validity, biases and confounders, statistical interpretation, evidence grading frameworks (GRADE, Cochrane Risk of Bias), and teaching critical analysis. Supports evidence apprais",
+      "tags": [
+        "critical-thinking",
+        "bias",
+        "logic",
+        "evidence",
+        "fallacy"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-critical-thinking/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1077,
+      "fullTokens": 3107,
+      "excerpted": true
+    },
+    {
+      "id": "research-scientific-writing",
+      "name": "scientific-writing",
+      "description": "Drafts, revises, and audits scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountability, confidentiality controls, and local consistency checks. Use for manuscript sections, references, declarati",
+      "tags": [
+        "scientific",
+        "writing",
+        "paper",
+        "abstract",
+        "manuscript"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-writing/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1111,
+      "fullTokens": 3556,
+      "excerpted": true
+    },
+    {
+      "id": "research-statistical-analysis",
+      "name": "statistical-analysis",
+      "description": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or surve",
+      "tags": [
+        "statistics",
+        "p-value",
+        "regression",
+        "anova",
+        "tests"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/statistical-analysis/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1147,
+      "fullTokens": 5672,
+      "excerpted": true
+    },
+    {
+      "id": "research-statistical-power",
+      "name": "statistical-power",
+      "description": "Calculates sample sizes and statistical power for study planning. Applies when someone asks \"how many subjects/samples/replicates do I need\", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size ",
+      "tags": [
+        "power",
+        "sample-size",
+        "effect-size",
+        "statistics"
+      ],
+      "category": "research",
+      "source": "github",
+      "sourceRepo": "K-Dense-AI/scientific-agent-skills",
+      "sourceUrl": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/statistical-power/SKILL.md",
+      "license": "MIT",
+      "commitSha": "e4e38c1",
+      "estimatedTokens": 1067,
+      "fullTokens": 4097,
+      "excerpted": true
+    }
+  ]
+}
