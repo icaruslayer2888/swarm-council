@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f14"/>
+  <circle cx="600" cy="215" r="72" fill="none" stroke="#7dd3fc" stroke-width="10"/>
+  <circle cx="600" cy="215" r="20" fill="#7dd3fc"/>
+  <circle cx="528" cy="215" r="14" fill="#f0abfc"/>
+  <circle cx="672" cy="215" r="14" fill="#86efac"/>
+  <text x="600" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="76" font-weight="700" fill="#f8fafc">Swarm Council</text>
+  <text x="600" y="460" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" fill="#cbd5e1">Multi-model drafts, blind review, synthesis</text>
+  <text x="600" y="525" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#7dd3fc">One key seats a starter council</text>
+</svg>
