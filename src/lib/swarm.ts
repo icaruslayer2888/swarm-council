@@ -15,7 +15,7 @@ import { PROVIDER_BY_ID } from "./providers";
 import { buildSkillPromptSection, estimateTokens } from "./skills";
 import { ChatCompletionError, fetchChatCompletion } from "./sse";
 
-const COMPACT_DRAFT_CHARS = 1800; // ~450 tokens when user toggles "Compact drafts"
+const SEAT_LENSES = ["Prioritise first principles and verifiable evidence; state key assumptions.", "Prioritise scepticism: failure modes, risks, edge cases and what could be wrong.", "Prioritise practical implementation: concrete steps, constraints and trade-offs.", "Prioritise the user's outcome: clarity, usability and the decision they must make.", "Prioritise alternatives: compare genuinely different approaches before recommending one."] as const; const COMPACT_DRAFT_CHARS = 1800; // ~450 tokens when user toggles "Compact drafts"
 const PER_PROVIDER_CONCURRENCY = 2;
 const OVERFLOW_WARN_THRESHOLD = 4000;
 
@@ -499,7 +499,7 @@ export async function runSwarm(options: RunSwarmOptions): Promise<SwarmRunRecord
 
   // Stage 1: Parallel drafts with per-provider concurrency guard
   await Promise.all(
-    run.drafts.map(async (draft) => {
+    run.drafts.map(async (draft, seatIndex) => {
       const sem = getSemaphore(semaphores, draft.ref.provider);
       await sem.run(async () => {
         if (options.signal.aborted) {
@@ -516,11 +516,13 @@ export async function runSwarm(options: RunSwarmOptions): Promise<SwarmRunRecord
             config: options.providerConfigs[draft.ref.provider],
             model: draft.ref.model,
             messages: [
-              { role: "system", content: stage1System },
+              { role: "system", content: `${stage1System}
+
+Seat lens (decorrelate from other seats; do not mention it): ${SEAT_LENSES[seatIndex % SEAT_LENSES.length]}` },
               { role: "user", content: options.prompt },
             ],
             maxTokens: options.stage1MaxTokens,
-            temperature: 0.5,
+            temperature: 0.35 + (seatIndex % 4) * 0.15,
             signal: options.signal,
             onDelta: (snap) => {
               draft.content = snap.content;
@@ -634,7 +636,7 @@ export async function runSwarm(options: RunSwarmOptions): Promise<SwarmRunRecord
 
           const orderedDrafts = review.labelOrder
             .map((lbl) => labeled.find((d) => d.label === lbl)!)
-            .filter(Boolean);
+            .filter((d) => Boolean(d) && d.draft.ref.id !== review.reviewer.id); // structured review, no self-review
           const { system, user } = buildStage2Prompt(
             options.prompt,
             orderedDrafts,
