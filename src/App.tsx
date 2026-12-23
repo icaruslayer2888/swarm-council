@@ -11,7 +11,7 @@ import type {
   SwarmRunRecord,
 } from "./types";
 import {
-  PROVIDERS,
+  PROVIDERS, buildStarterRoster,
   isProviderReady,
   loadProviderConfigs,
   loadStorageMode,
@@ -82,7 +82,7 @@ export function App() {
   const [providerConfigs, setProviderConfigs] = useState<ProviderConfigMap>(() =>
     loadProviderConfigs(loadStorageMode()),
   );
-  const [roster, setRoster] = useState<ModelRef[]>(() => loadSavedRoster());
+  const [roster, setRoster] = useState<ModelRef[]>(() => loadSavedRoster()); const starterSeededRef = useRef(false); useEffect(() => { if (starterSeededRef.current) return; if (roster.length) { starterSeededRef.current = true; return; } const starter = buildStarterRoster(providerConfigs); if (starter.length) { starterSeededRef.current = true; setRoster(starter); } }, [providerConfigs, roster.length]); // one-key onboarding
   const [chairmanMode, setChairmanMode] = useState<"auto" | "pinned">("auto");
   const [pinnedChairman, setPinnedChairman] = useState<ModelRef | null>(null);
 
