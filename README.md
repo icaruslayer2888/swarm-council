@@ -57,6 +57,14 @@ Build and deploy to Cloudflare Pages:
 npm run deploy:pages
 ```
 
+## Auto-deploy (GitHub Actions)
+
+Pushes to `main` (and manual runs) trigger `.github/workflows/deploy.yml`, which runs `typecheck`, `test`, `build`, and deploys `dist/` to `swarm-council.pages.dev`.
+
+Required repository secrets (**Settings → Secrets and variables → Actions**):
+- `CLOUDFLARE_ACCOUNT_ID`
+- `CLOUDFLARE_API_TOKEN` (scoped to **Account → Cloudflare Pages → Edit**)
+
 ## Notes
 
 - Static assets and `public/skills/*.json` are served directly from Cloudflare Pages CDN; `public/_routes.json` routes only `/api/*` through `dist/_worker.js`.
