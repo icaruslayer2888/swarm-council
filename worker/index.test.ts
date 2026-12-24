@@ -57,6 +57,64 @@ describe("stateless edge proxy worker", () => {
     );
     expect(evil.status).toBe(403);
     expect(evil.headers.get("Access-Control-Allow-Origin")).toBeNull();
+
+    const crossSite = await worker.fetch(
+      new Request(`${ALLOWED_ORIGIN}/api/proxy/gemini/models`, {
+        headers: {
+          "Sec-Fetch-Site": "cross-site",
+          Authorization: "Bearer secret",
+        },
+      }),
+      makeEnv(),
+      ctx,
+    );
+    expect(crossSite.status).toBe(403);
+  });
+
+  it("allows same-origin GET requests when browsers omit Origin header", async () => {
+    globalThis.fetch = vi.fn(async () =>
+      new Response(JSON.stringify({ data: [] }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      }),
+    ) as typeof fetch;
+
+    const viaFetchSite = await worker.fetch(
+      new Request(`${ALLOWED_ORIGIN}/api/proxy/groq/models`, {
+        headers: {
+          "Sec-Fetch-Site": "same-origin",
+          Authorization: "Bearer gsk_test",
+        },
+      }),
+      makeEnv(),
+      ctx,
+    );
+    expect(viaFetchSite.status).toBe(200);
+
+    const viaReferer = await worker.fetch(
+      new Request(`${ALLOWED_ORIGIN}/api/proxy/gemini/models`, {
+        headers: {
+          Referer: `${ALLOWED_ORIGIN}/`,
+          Authorization: "Bearer AIza_test",
+        },
+      }),
+      makeEnv(),
+      ctx,
+    );
+    expect(viaReferer.status).toBe(200);
+
+    // Must still block cross-origin Referer without Origin
+    const badReferer = await worker.fetch(
+      new Request(`${ALLOWED_ORIGIN}/api/proxy/gemini/models`, {
+        headers: {
+          Referer: "https://evil.example/page",
+          Authorization: "Bearer AIza_test",
+        },
+      }),
+      makeEnv(),
+      ctx,
+    );
+    expect(badReferer.status).toBe(403);
   });
 
   it("rejects unknown providers and disallowed paths", async () => {

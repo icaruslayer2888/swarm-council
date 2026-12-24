@@ -61,13 +61,31 @@ function isLocalDevOrigin(origin: string): boolean {
   }
 }
 
+function isAllowedOriginValue(
+  origin: string,
+  requestOrigin: string,
+  env: ProxyEnv,
+): boolean {
+  if (origin === requestOrigin) return true;
+
+  if (env.ALLOWED_ORIGINS) {
+    const list = env.ALLOWED_ORIGINS.split(",")
+      .map((item) => item.trim())
+      .filter(Boolean);
+    if (list.includes(origin)) return true;
+  }
+
+  if (env.ENVIRONMENT === "dev" && isLocalDevOrigin(origin)) {
+    return true;
+  }
+
+  return false;
+}
+
 export function resolveAllowedOrigin(
   request: Request,
   env: ProxyEnv,
 ): string | null {
-  const origin = request.headers.get("Origin");
-  if (!origin) return null;
-
   let requestOrigin = "";
   try {
     requestOrigin = new URL(request.url).origin;
@@ -75,17 +93,32 @@ export function resolveAllowedOrigin(
     return null;
   }
 
-  if (origin === requestOrigin) return origin;
-
-  if (env.ALLOWED_ORIGINS) {
-    const list = env.ALLOWED_ORIGINS.split(",")
-      .map((item) => item.trim())
-      .filter(Boolean);
-    if (list.includes(origin)) return origin;
+  const origin = request.headers.get("Origin");
+  if (origin) {
+    return isAllowedOriginValue(origin, requestOrigin, env) ? origin : null;
   }
 
-  if (env.ENVIRONMENT === "dev" && isLocalDevOrigin(origin)) {
-    return origin;
+  // Browsers omit the Origin header on same-origin GET/HEAD requests (Fetch spec).
+  // Accept same-origin GET when confirmed by Sec-Fetch-Site or Referer origin.
+  if (request.method === "GET") {
+    const secFetchSite = request.headers.get("Sec-Fetch-Site")?.toLowerCase();
+    if (secFetchSite === "same-origin") {
+      return requestOrigin;
+    }
+    if (secFetchSite && secFetchSite !== "none") {
+      return null;
+    }
+    const referer = request.headers.get("Referer");
+    if (referer) {
+      try {
+        const refererOrigin = new URL(referer).origin;
+        if (isAllowedOriginValue(refererOrigin, requestOrigin, env)) {
+          return refererOrigin;
+        }
+      } catch {
+        return null;
+      }
+    }
   }
 
   return null;

@@ -306,13 +306,33 @@ export async function fetchProviderModels(
   });
 
   if (!response.ok) {
+    let detail = "";
+    try {
+      const errBody = (await response.json()) as {
+        error?: string | { message?: string };
+        message?: string;
+        detail?: string;
+      };
+      if (typeof errBody.error === "string") detail = errBody.error;
+      else if (typeof errBody.error?.message === "string")
+        detail = errBody.error.message;
+      else if (typeof errBody.message === "string") detail = errBody.message;
+      else if (typeof errBody.detail === "string") detail = errBody.detail;
+    } catch {
+      // Ignore non-JSON error bodies
+    }
+    const cleanDetail = detail.trim().slice(0, 120);
     const hint =
       response.status === 401 || response.status === 403
         ? "Auth error"
         : response.status === 429
           ? "Rate limited"
           : `HTTP ${response.status}`;
-    throw new Error(`${hint} (${response.status})`);
+    throw new Error(
+      cleanDetail
+        ? `${hint} (${response.status}): ${cleanDetail}`
+        : `${hint} (${response.status})`,
+    );
   }
 
   const data = (await response.json()) as {
