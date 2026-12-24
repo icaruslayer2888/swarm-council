@@ -619,8 +619,6 @@ Seat lens (decorrelate from other seats; do not mention it): ${SEAT_LENSES[seatI
     }));
     emit();
 
-    const validLabels = labeled.map((d) => d.label!);
-
     await Promise.all(
       run.reviews.map(async (review) => {
         const sem = getSemaphore(semaphores, review.reviewer.provider);
@@ -636,7 +634,7 @@ Seat lens (decorrelate from other seats; do not mention it): ${SEAT_LENSES[seatI
 
           const orderedDrafts = review.labelOrder
             .map((lbl) => labeled.find((d) => d.label === lbl)!)
-            .filter((d) => Boolean(d) && d.draft.ref.id !== review.reviewer.id); // structured review, no self-review
+            .filter((d) => Boolean(d) && d.ref.id !== review.reviewer.id); // structured review, no self-review
           const { system, user } = buildStage2Prompt(
             options.prompt,
             orderedDrafts,
@@ -665,7 +663,10 @@ Seat lens (decorrelate from other seats; do not mention it): ${SEAT_LENSES[seatI
             review.rawText = res.content;
             review.thinking = res.thinking;
             review.durationMs = res.durationMs;
-            const parsed = parseReviewOutput(res.content, validLabels);
+            const parsed = parseReviewOutput(
+              res.content,
+              orderedDrafts.map((d) => d.label!),
+            );
             review.parsed = parsed.parsed;
             review.rankings = parsed.rankings;
             review.summary = parsed.summary;
